@@ -1,0 +1,10 @@
+syntax = "proto3";
+
+package productsPBv2;
+
+
+option go_package = "example.com/pkg/products/api/gen/v2;productsPBv2";
+
+message ResponseMsg {
+  string message = 1;
+}

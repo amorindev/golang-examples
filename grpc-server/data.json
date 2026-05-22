@@ -1,0 +1,32 @@
+{
+  "products": [
+    {
+      "name": "p1",
+      "desc": "desc1",
+      "price": 100.2,
+      "stock": 100,
+      "category_name": "c1"
+    },
+    {
+      "name": "p2",
+      "desc": "desc2",
+      "price": 200.2,
+      "stock": 200,
+      "category_name": "c2"
+    },
+    {
+      "name": "p3",
+      "desc": "desc3",
+      "price": 300.2,
+      "stock": 300,
+      "category_name": "c1"
+    },
+    {
+      "name": "p4",
+      "desc": "desc4",
+      "price": 400.2,
+      "stock": 400,
+      "category_name": "c2"
+    }
+  ]
+}
