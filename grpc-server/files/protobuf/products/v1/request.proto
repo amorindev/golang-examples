@@ -1,0 +1,38 @@
+syntax = "proto3";
+
+package productsPBv1;
+
+option go_package = "example.com/pkg/products/api/gen/v1;productsPBv1";
+
+message CreateReq {
+  string                    name          = 1;
+  string                    desc          = 2;
+  double                    price        = 3;
+  int32                     stock         = 4;
+  string                    category_name = 5;
+}
+
+message GetAllReq {
+  optional string category = 1;
+}
+
+message GetReq {
+  int64 id = 1;
+}
+
+message UpdateReq{
+  int64           id      = 1;
+  UpdateProductReq product = 2;
+}
+
+message UpdateProductReq {
+  string name          = 1;
+  string desc          = 2;
+  double price         = 3;
+  int32  stock         = 4;
+  string category_name = 5;
+}
+
+message DeleteReq {
+  int64 id = 1;
+}

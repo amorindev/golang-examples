@@ -1,0 +1,11 @@
+syntax = "proto3";
+
+package productsPBv1;
+
+import "domain.proto";
+
+option go_package = "example.com/pkg/products/api/gen/v1;productsPBv1";
+
+message GetAllResp {
+  repeated Product products = 1;
+}

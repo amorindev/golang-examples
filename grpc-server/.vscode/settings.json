@@ -1,0 +1,9 @@
+{
+  // Import paths for IntelliSense and diagnostics (recommended)
+  "protobuf.includes": [
+    "${workspaceFolder}/files/protobuf/v1",
+    "${workspaceFolder}/files/protobuf/v2"
+  ],
+  // Protoc compilation settings
+  "protobuf.protoc.path": "protoc"
+}

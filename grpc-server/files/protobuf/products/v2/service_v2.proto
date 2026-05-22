@@ -1,0 +1,24 @@
+syntax = "proto3";
+
+// Avoid name collisions between Protobuf messages
+package productsPBv2;
+
+import "response_v2.proto";
+import "google/protobuf/empty.proto";
+
+// ; define package name
+option go_package = "example.com/pkg/products/api/gen/v2;productsPBv2";
+
+// Service responsible for product management
+service ProductService {
+  // Create a new product v2
+  rpc Create(google.protobuf.Empty) returns (productsPBv2.ResponseMsg){}
+  // Get all products v2, 'category' filter is optional
+  rpc GetAll(google.protobuf.Empty) returns (productsPBv2.ResponseMsg){}
+  // Get product by id v2
+  rpc Get(google.protobuf.Empty) returns (productsPBv2.ResponseMsg){}
+  // Update a product v2
+  rpc Update(google.protobuf.Empty) returns (productsPBv2.ResponseMsg){}
+  // Delete a product v2
+  rpc Delete(google.protobuf.Empty) returns (productsPBv2.ResponseMsg){}
+}

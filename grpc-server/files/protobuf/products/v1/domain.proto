@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package productsPBv1;
+
+import "google/protobuf/timestamp.proto";
+
+option go_package = "example.com/pkg/products/api/gen/v1;productsPBv1";
+
+message Product {
+  int64                     id            = 1;
+  string                    name          = 2;
+  string                    desc          = 3;
+  double                    price         = 4;
+  int32                     stock         = 5;
+  string                    category_name = 6;
+  google.protobuf.Timestamp created_at    = 7;
+  google.protobuf.Timestamp updated_at    = 8;
+}
