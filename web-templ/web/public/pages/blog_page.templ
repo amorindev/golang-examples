@@ -1,0 +1,31 @@
+package pages
+
+import (
+    "example.com/web/public/components"
+    "example.com/web/public/layouts"
+    "example.com/web/public/domain"
+)
+
+templ BlogPage(articles []*domain.Article) {
+	@layouts.Base("blog", BlogContent(articles))
+}
+
+templ BlogContent(articles []*domain.Article) {
+	<style>
+		.articles {
+			list-style: none;
+			padding: 0;
+			margin: 0;
+			width: 100%;
+			display: grid;
+			grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+			gap: 20px;
+		}
+	</style>
+
+	<ul class="articles">
+		for _, article := range articles {
+			@components.ArticleCard(article)
+		}
+	</ul>
+}

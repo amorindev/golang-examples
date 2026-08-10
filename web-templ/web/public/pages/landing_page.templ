@@ -1,0 +1,12 @@
+package pages
+
+import "example.com/web/public/layouts"
+
+
+templ LandingPage() {
+	@layouts.Base("landing", LandingContent())
+}
+
+templ LandingContent() {
+	<h1>Landing</h1>
+}

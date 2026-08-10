@@ -1,0 +1,12 @@
+package pages
+
+import "example.com/web/public/layouts"
+
+
+templ AboutUsPage() {
+	@layouts.Base("about_us", AboutUsContent())
+}
+
+templ AboutUsContent() {
+	<h1>About us</h1>
+}

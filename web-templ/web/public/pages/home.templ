@@ -1,0 +1,55 @@
+package pages
+
+import "example.com/web/public/domain"
+
+templ HomePage(tasks []*domain.Task, user *domain.User) {
+	<div>
+		<h1>Home Page</h1>
+
+		<hr/>
+
+		<h2>Conditionals - if else</h2>
+		if user.IsActive {
+      		<p>{user.Name} {user.LastName}</p>
+		} else {
+      		<p>User is not active</p>
+		}
+
+		<hr/>
+		
+		<h2>Loops - for</h2>
+		
+		<ul>
+			for _, task := range tasks {
+				<li>{task.ID} - {task.Text} - {task.IsCompleted}</li>
+			}
+		</ul>
+
+		<hr/>
+
+		<h2>Null or empty values</h2>
+		
+		if user == nil {
+      		<p>User is not active</p>
+		}	
+		if user.Name != "" {
+      		<p>User name is {user.Name}</p>
+		}
+
+		if user.Avatar != "" {
+			<img src={user.Avatar} width="100" height="80" alt="image not found">
+		}	
+
+		<hr />
+		
+		<h2>Nested statements</h2>
+		 
+		for _, task := range tasks {
+			if task.IsCompleted {
+          		<p>task completed: {task.Text}</p>
+			} else {
+          		<p>task is not completed: {task.Text}</p>
+			}
+		}
+	</div>
+}   
